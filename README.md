@@ -32,6 +32,6 @@ Made with 🎨 by [in.ingr.seju](https://github.com/ingr-in/seju-art-studio)
 ---
 | *Documentation for* | *Seju 🎨 Art Studio* |
 |----------------------|-----------------------|
-| _**[SEJU•INGR•IN](suru.ingr.in)**_ | _**Author : IN**_ |
+| _**[SEJU•INGR•IN](https://www.seju.ingr.in)**_ | _**Author : IN**_ |
 | **_Maintained by: Seju Team_** | **_Last Updated: December 12, 2026_** |
 
