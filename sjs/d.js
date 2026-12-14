@@ -1,0 +1,1 @@
+export function d(){const art=window.currentArt||'';if(!art){alert('Please generate ASCII Art first!');return}const blob=new Blob([art],{type:'text/plain;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='ascii-art.txt';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000)}
