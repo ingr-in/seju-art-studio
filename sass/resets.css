@@ -1,0 +1,68 @@
+
+/* ---------- RESET & TOKENS ---------- */
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  :root {
+    --rose: #F8BBD0;
+    --lavender: #E1BEE7;
+    --blush-cream: #FFF8F5;
+    --deep-plum: #4A2C3D;
+    --coral: #FF8A9B;
+    --mint: #B2DFDB;
+    --soft-white: #FFFFFF;
+    --muted: #6b4d5b;
+    --shadow-sm: 0 4px 12px rgba(248, 187, 208, 0.25);
+    --shadow-md: 0 8px 28px rgba(248, 187, 208, 0.35);
+    --radius-card: 24px;
+    --radius-btn: 60px;
+    --radius-input: 16px;
+    --spacing-xs: 8px;
+    --spacing-sm: 16px;
+    --spacing-md: 24px;
+    --spacing-lg: 32px;
+    --spacing-xl: 48px;
+  }
+
+  body {
+    background: var(--blush-cream);
+    color: var(--deep-plum);
+    font-family: 'Quicksand', sans-serif;
+    font-weight: 400;
+    line-height: 1.6;
+    min-height: 100vh;
+    padding: var(--spacing-xl) var(--spacing-md);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow-x: hidden;
+  }
+
+  
+  /* ---------- MAIN CONTAINER ---------- */
+  .container {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 1080px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  
+/* ---------- FOOTER ---------- */
+  footer {
+    margin-top: var(--spacing-sm);
+    font-size: 0.78rem;
+    color: #b294a2;
+    letter-spacing: 1px;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+  }
+
+
+  ::selection {
+    background: var(--rose);
+    color: var(--deep-plum);
+  }

@@ -1,0 +1,43 @@
+
+  /* ---------- PREVIEW ---------- */
+  .preview {
+    overflow: auto;
+    background: #FFF8F5;
+    padding: 24px 16px;
+    border-radius: var(--radius-input);
+    min-height: 200px;
+    border: 1.5px dashed rgba(248, 187, 208, 0.8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.3s;
+  }
+
+  pre {
+    width: max-content;
+    margin: auto;
+    font-family: 'Courier New', monospace;
+    font-size: 10px;
+    line-height: 1;
+    white-space: pre;
+  }
+#fontstyle option {
+  font-family: inherit;
+}
+
+#fontstyle option[value="Arial"] {
+  font-family: Arial, sans-serif;
+}
+
+#fontstyle option[value="cursive"] {
+  font-family: cursive;
+}
+
+#fontstyle option[value="serif"] {
+  font-family: serif;
+}
+
+#fontstyle option[value="monospace"] {
+  font-family: monospace;
+}
+  

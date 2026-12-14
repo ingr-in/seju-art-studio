@@ -1,0 +1,8 @@
+  /* ---------- RESPONSIVE ---------- */
+  @media (max-width: 640px) {
+    body { padding: var(--spacing-md) var(--spacing-sm); }
+    .panel { padding: var(--spacing-md); border-radius: 20px; }
+    .colors { grid-template-columns: 1fr; }
+    .actions { grid-template-columns: 1fr; }
+    .logo-mark { letter-spacing: 4px; }
+  }

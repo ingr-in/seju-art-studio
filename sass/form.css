@@ -1,0 +1,91 @@
+/* ---------- FORM CONTROLS ---------- */
+  label {
+    display: block;
+    margin: 16px 0 6px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    color: #8a6b7a;
+  }
+
+  input[type="text"],
+  input[type="color"],
+  input[type="range"],
+  select,
+  button {
+    width: 100%;
+    font-family: 'Quicksand', sans-serif;
+  }
+
+  input[type="text"],
+  select {
+    padding: 12px 16px;
+    border-radius: var(--radius-input);
+    border: 1.5px solid rgba(248, 187, 208, 0.7);
+    background: rgba(255, 255, 255, 0.85);
+    color: var(--deep-plum);
+    font-size: 1rem;
+    font-weight: 500;
+    transition: border-color 0.2s, box-shadow 0.2s;
+  }
+  input[type="text"]:focus,
+  select:focus {
+    outline: none;
+    border-color: var(--coral);
+    box-shadow: 0 0 0 4px rgba(255, 138, 155, 0.2);
+  }
+
+  input[type="color"] {
+    height: 44px;
+    padding: 4px;
+    border-radius: var(--radius-input);
+    border: 1.5px solid rgba(248, 187, 208, 0.7);
+    background: white;
+    cursor: pointer;
+  }
+
+  input[type="range"] {
+    -webkit-appearance: none;
+    appearance: none;
+    height: 8px;
+    border-radius: 20px;
+    background: linear-gradient(90deg, var(--rose), var(--lavender));
+    margin-top: 6px;
+    cursor: pointer;
+  }
+  input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: var(--coral);
+    border: 3px solid white;
+    box-shadow: 0 2px 8px rgba(255, 138, 155, 0.6);
+    cursor: pointer;
+  }
+  input[type="range"]::-moz-range-thumb {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: var(--coral);
+    border: 3px solid white;
+    box-shadow: 0 2px 8px rgba(255, 138, 155, 0.6);
+    cursor: pointer;
+  }
+
+  .colors {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+
+  small {
+    display: block;
+    margin-top: 4px;
+    font-size: 0.78rem;
+    color: #a58b97;
+    font-weight: 400;
+  }
+

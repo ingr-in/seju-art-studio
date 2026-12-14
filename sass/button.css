@@ -1,0 +1,47 @@
+/* ---------- BUTTONS ---------- */
+  button {
+    padding: 14px 28px;
+    border-radius: var(--radius-btn);
+    border: none;
+    font-family: 'Quicksand', sans-serif;
+    font-weight: 700;
+    font-size: 1rem;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.25s ease, background 0.2s;
+  }
+
+  .btn-generate {
+    background: linear-gradient(135deg, var(--coral) 0%, #f59aaa 100%);
+    color: white;
+    box-shadow: 0 8px 20px rgba(255, 138, 155, 0.45);
+    margin-top: var(--spacing-md);
+  }
+  .btn-generate:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 14px 28px rgba(255, 138, 155, 0.6);
+  }
+
+  .actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: var(--spacing-md);
+  }
+
+  .btn-secondary {
+    background: rgba(255, 255, 255, 0.85);
+    border: 1.5px solid var(--rose);
+    color: var(--deep-plum);
+  }
+  .btn-secondary:hover {
+    background: rgba(248, 187, 208, 0.25);
+    border-color: var(--coral);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-sm);
+  }
+
+  button:focus-visible {
+    outline: 3px solid var(--coral);
+    outline-offset: 3px;
+  }
