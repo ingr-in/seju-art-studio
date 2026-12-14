@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Seju &hearts; Art Studio</title>
+<link rel="icon" type="icon/png" href="./favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="/sass/app.css">
+  <script type="module" src="./sjs/app.js" defer></script>
+</head>
+<body>
+
+  <!-- floating decor -->
+  <span class="decor float-slow" style="top: 30px; left: 3%; font-size: 2.6rem;">🌸</span>
+  <span class="decor float-medium" style="top: 140px; right: 4%; font-size: 2.2rem;">✨</span>
+  <span class="decor float-slow" style="bottom: 80px; left: 5%; font-size: 2rem;">🌷</span>
+  <span class="decor float-medium" style="bottom: 40px; right: 6%; font-size: 2.4rem;">✿</span>
+  <span class="decor float-slow" style="top: 50%; left: 1%; font-size: 1.6rem;">✧</span>
+
+  <div class="container">
+
+    <!-- logo -->
+    <div class="logo-section">
+      <div class="logo-mark">
+        <span class="logo-sparkle">✧</span> <span style="font-family: cursive, 'Courier New', Courier, monospacecursive;">Seju</span> <span class="logo-sparkle">✧</span>
+      </div>
+      <div class="tagline">art <i class="fa-solid fa-beat-fade"
+   style="color: rgb(200, 50, 206);">🎨</i> studio</div>
+    </div>
+
+    <!-- generator controls -->
+    <div class="panel">
+      <h2>Create your art</h2>
+
+      <label for="text">Enter Text</label>
+      <input id="text" type="text" value="seju.ingr.in" maxlength="30">
+
+      <label for="chars">Characters (light → dark)</label>
+      <input id="chars" type="text" value=" .#@$%" maxlength="30">
+      <small>Single character repeats · multiple characters create shading</small>
+
+      <label for="fontSize">Font Size</label>
+      <input type="range" id="fontSize" min="30" max="180" value="100">
+      <label for="fontstyle">Font Style</label>
+      <select id="fontstyle">
+  <option value="Arial" style="font-family:Arial">Arial</option>
+  <option value="sans-serif" style="font-family:sans-serif">Sans Serif</option>
+  <option value="cursive" style="font-family:cursive">Cursive</option>
+  <option value="serif" style="font-family:serif">Serif</option>
+  <option value="monospace" style="font-family:monospace">Monospace</option>
+</select>
+
+      <label for="width">Art Width (columns)</label>
+      <input type="range" id="width" min="30" max="180" value="100">
+
+      <label for="colorMode">Color Mode</label>
+      <select id="colorMode">
+        <option value="solid">Single Color</option>
+        <option value="gradient">Linear Gradient</option>
+      </select>
+
+      <div class="colors">
+        <div>
+          <label for="color1">Color 1</label>
+          <input type="color" id="color1" value="#FF8A9B">
+        </div>
+        <div>
+          <label for="color2">Color 2</label>
+          <input type="color" id="color2" value="#E1BEE7">
+        </div>
+      </div>
+
+      <label for="angle">Gradient Angle</label>
+      <input type="range" id="angle" min="0" max="360" value="90">
+
+      <label for="bg">Preview Background</label>
+      <input type="color" id="bg" value="#FFF8F5">
+<button class="btn-generate" onclick="generate()">
+  <i class="fa-solid fa-wand-magic-sparkles"></i>
+  Generate ✨  Design</button>
+    </div>
+
+    <!-- preview & actions -->
+    <div class="panel">
+      <h2>Live Preview</h2>
+      <div class="preview" id="preview">
+        <pre>Design Preview</pre>
+      </div>
+<div class="actions">
+  <button class="btn-secondary" onclick="copyArt()">
+    <i class="fa-regular fa-copy"></i> Copy Art
+  </button>
+
+  <button class="btn-secondary" onclick="downloadArt()">
+    <i class="fa-solid fa-download"></i> Download TXT
+  </button>
+</div>
+
+    <canvas id="canvas" style="display:none"></canvas>
+  </div>
+
+  <footer>✦ designed with care ·<i class="fa-solid fa-beat-fade"
+   style="color: rgb(200, 50, 206);">🥰</i> seju ✦</footer>
+</body>
+</html>
